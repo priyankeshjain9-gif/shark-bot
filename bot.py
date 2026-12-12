@@ -2,7 +2,7 @@ import os, json, time, requests
 import pandas as pd
 from datetime import datetime, timedelta, timezone
 
-TELEGRAM_BOT_TOKEN = "9067525847:AAFBbWtwzCOMNSo9IipghR7T2npgVvwp8GY"
+TELEGRAM_BOT_TOKEN = "os.environ.get("TELEGRAM_BOT_TOKEN", "")
 TELEGRAM_CHAT_ID   = "460693606"
 
 STATE_FILE    = "shark_paper_bot_state.json"
