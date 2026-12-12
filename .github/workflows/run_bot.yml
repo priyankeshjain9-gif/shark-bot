@@ -27,7 +27,10 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Run bot for ~3 hours
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: timeout 10500 python bot.py || true
+
 
       - name: Save updated balance and trade logs
         run: |
