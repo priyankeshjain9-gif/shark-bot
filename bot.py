@@ -2,6 +2,7 @@ import os, json, time, requests
 import pandas as pd
 from datetime import datetime, timedelta, timezone
 
+import os
 TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 TELEGRAM_CHAT_ID   = "460693606"
 
